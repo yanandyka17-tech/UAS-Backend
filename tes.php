@@ -17,9 +17,9 @@ while ($antrean['D'] || $antrean['L'] || $antrean['B']) {
         $hitung++;
     } elseif ($gol === 'B') {
         $hitung = 0;
-    }   // D tidak mengubah hitungan
+    }   
 
     if ($kode === 'L1') {
-        $antrean['D'][] = 'D1';   // darurat datang setelah L1
+        $antrean['D'][] = 'D1';   
     }
 }
